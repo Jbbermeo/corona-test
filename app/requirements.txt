@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-cloud-aiplatform
+langchain
+langchain-google-genai
+langchain-community
+sqlalchemy-bigquery
+google-cloud-bigquery
+google-auth
